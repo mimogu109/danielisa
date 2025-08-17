@@ -1,0 +1,33 @@
+body {
+    background-color:rgb(80, 227, 227);
+    font-family: Bahnschrift, sans-serif;
+    text-align: center;
+}
+
+.divs {
+    background-color: rgb(166, 202, 214);
+    border: 2px solid black;
+    border-radius: 100px;
+    padding: 20px;
+    margin: 10px;
+    width: 50%;
+    height: 20px
+}
+
+#maindiv {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#lastone {
+    width: 100%;
+    background-color: rgb(220, 184, 93);
+    border: 2px solid black;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+
+}
